@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Albert</title>
+        <item>
+            <title>1</title>
+            <pubDate>Wed, 23 Dec 2026 13:32:08 +0100</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://corentinazamoun.github.io/albert/Albert-1.zip" length="5702847" type="application/octet-stream" sparkle:edSignature="9xtizrT5A5OUtHSzAqzIh6d0sU0K2I57YigkLy3ht0J0n2eyGmfoiIoEvRCCJPou82ImpZCx6K+PoJfJA3kUDw=="/>
+        </item>
+    </channel>
+</rss>
