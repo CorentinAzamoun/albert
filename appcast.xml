@@ -3,6 +3,15 @@
     <channel>
         <title>Albert</title>
         <item>
+            <title>1.2</title>
+            <pubDate>Tue, 29 Dec 2026 10:51:07 +0100</pubDate>
+            <sparkle:version>1.2</sparkle:version>
+            <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://corentinazamoun.github.io/albert/Albert-1.2.zip" length="6970575" type="application/octet-stream" sparkle:edSignature="U8/mMx+BS6nsy2N1Hi4I56y85ual587y8qyHKBw6MlOOVayea349K04RAqxfHf2jYUwgw+9EZe0ee8jt7qC7DA=="/>
+        </item>
+        <item>
             <title>1.1</title>
             <pubDate>Tue, 29 Dec 2026 10:14:25 +0100</pubDate>
             <sparkle:version>1.1</sparkle:version>
