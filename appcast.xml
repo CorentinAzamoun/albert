@@ -3,6 +3,15 @@
     <channel>
         <title>Albert</title>
         <item>
+            <title>1.3</title>
+            <pubDate>Tue, 29 Dec 2026 12:43:35 +0100</pubDate>
+            <sparkle:version>1.3</sparkle:version>
+            <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://corentinazamoun.github.io/albert/Albert-1.3.zip" length="7022885" type="application/octet-stream" sparkle:edSignature="mMkk4zPwoN+WjTzREvGeDro0sucgxunKiUH5lPs6xgQ2DyX1JtwjjauMbJUjSIFHZqHO/siEtuOZZL2YRLj0DA=="/>
+        </item>
+        <item>
             <title>1.2</title>
             <pubDate>Tue, 29 Dec 2026 10:51:07 +0100</pubDate>
             <sparkle:version>1.2</sparkle:version>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://corentinazamoun.github.io/albert/Albert-1.1.zip" length="5695054" type="application/octet-stream" sparkle:edSignature="J1SdSyVN2nWxFF5vlhhES0ccEQaKIp3Bb9y6FJama4GSKn/aAV0QFyxJR0OTHRPlRP75Lm9lyRU7RPVAOML2DQ=="/>
-        </item>
-        <item>
-            <title>1</title>
-            <pubDate>Wed, 23 Dec 2026 13:32:08 +0100</pubDate>
-            <sparkle:version>1</sparkle:version>
-            <sparkle:shortVersionString>1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://corentinazamoun.github.io/albert/Albert-1.zip" length="5702847" type="application/octet-stream" sparkle:edSignature="9xtizrT5A5OUtHSzAqzIh6d0sU0K2I57YigkLy3ht0J0n2eyGmfoiIoEvRCCJPou82ImpZCx6K+PoJfJA3kUDw=="/>
         </item>
     </channel>
 </rss>
